@@ -1,5 +1,13 @@
 # LeakGuard AI
 
+## Overview
+
+LeakGuard AI is a Python security tool for detecting accidental secret exposure in source code, staged Git changes, client-side configuration, and build artifacts. Deterministic findings control blocking decisions. An experimental logistic regression model provides advisory scores based on contextual signals.
+
+- **Try it locally** with [installation](#installation) and [quick start](#quick-start).
+- **Review the engineering** in the [architecture](docs/architecture.md) and [security model](docs/security-model.md).
+- **Inspect the ML evaluation** in the [model card](docs/model-card-candidate-v2.md), [data card](docs/data-card.md), and [holdout report](reports/candidate_v2_holdout_benchmark_v1.json). The datasets are synthetic, and the model is evaluated as an advisory component.
+
 > **Code fast with AI. Ship without leaking secrets.**
 
 LeakGuard AI is a local-first security gate for detecting accidental secret exposure in source code, staged Git changes, and selected build artifacts.
